@@ -46,12 +46,12 @@ def symbol_icon(kind: str) -> QtGui.QIcon:
     return QtGui.QIcon(pixmap)
 
 
-# Run times and CFD agreement measured on the examples (docs/validation_and_performance.md, section 3).
+# Low's runtime estimate is from the examples; Medium and High use finer flow grids.
 ACCURACY_TIPS = {fidelity: f"{text} ({FIDELITY_CELLS[fidelity]} flow cells across the smaller channel dimension)"
                  for fidelity, text in (
                      ("preview", "Low: fastest, 1-2 s on the examples; the default"),
-                     ("medium", "Medium: typically 2.4x Low's run time; within the CFD targets on every example"),
-                     ("reference", "High: typically 3.5x Low's run time; closest to the CFD on most examples"))}
+                     ("medium", "Medium: finer flow grid; slower than Low"),
+                     ("reference", "High: finest flow grid; slower and uses more memory"))}
 
 
 def examples_dir() -> Path:

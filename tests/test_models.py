@@ -157,7 +157,7 @@ def test_accuracy_presets_refine_the_flow_grid(examples_dir):
     for fidelity in ("preview", "medium", "reference"):
         cfg.model.fidelity = fidelity
         cells.append(flow_cells(cfg))
-    assert cells == [(24, 12), (36, 18), (40, 20)] and list(FIDELITY_CELLS.values()) == [12, 18, 20]
+    assert cells == [(24, 12), (44, 22), (64, 32)] and list(FIDELITY_CELLS.values()) == [12, 22, 32]
     assert ProjectConfig.from_dict(cfg.to_dict()).model.fidelity == "reference"
 
 

@@ -332,7 +332,7 @@ and the accuracy record.
 
 - **Layout:** One window, no tabs. Left: settings and solver speed comparison. Right: geometry editor, animated 3D view, and results.
 - **Toolbar:** Run, Cancel, Auto-update, Accuracy, examples, and comparison options.
-- **Accuracy:** Low (12 cells), Medium (18), High (20) across the smaller channel dimension.
+- **Accuracy:** Low (12 cells), Medium (22), High (32) across the smaller channel dimension.
 - **Results:** Solver outputs displayed side by side, with aligned cross-sections and export options.
 - **Station slider:** Shows fluid distribution at different channel positions without recalculating.
 - **Status:** Green = current result, red = outdated result. Unavailable simulations are clearly marked.

@@ -20,7 +20,7 @@ from ..solvers.stokes import RectilinearGrid, WallOpening, graded_faces, snap_fa
 from ..transport import OpeningShape
 
 # Flow cells across the smaller channel dimension (the app shows these as Accuracy Low / Medium / High).
-FIDELITY_CELLS = {"preview": 12, "medium": 18, "reference": 20}
+FIDELITY_CELLS = {"preview": 12, "medium": 22, "reference": 32}
 
 
 @dataclass
