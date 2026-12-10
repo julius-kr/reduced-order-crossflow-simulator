@@ -67,3 +67,8 @@ Packaged builds include GPL-3.0 upstream code and must follow its licence requir
 
 - [Architecture and code walkthrough](docs/architecture.md)
 - [CLI options](src/crossflow_simulator/cli.py) (`crossflow --help`)
+
+## License
+
+This project is licensed under the GNU General Public License v3.0.
+See [LICENSE](LICENSE) for details.
